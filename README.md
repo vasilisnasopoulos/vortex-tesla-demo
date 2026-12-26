@@ -181,6 +181,11 @@ Needs `python3` and `git`; `go` (and `libzmq`) only for part B.
 - Tesla's server is measured as "received", not benchmarked — that was not the
   question.
 
+## Use it on your system
+
+Do your devices have to agree without a server in the middle? I run paid pilots of Vortex: we agree in writing what the pilot must show, and you decide from the results.
+The first call is free: [vasilis_nasopoulos@hotmail.com](mailto:vasilis_nasopoulos@hotmail.com) · [vasilisnasopoulos.github.io](https://vasilisnasopoulos.github.io/)
+
 ## License
 
 Everything in this repository is MIT. The Vortex node is not in this
